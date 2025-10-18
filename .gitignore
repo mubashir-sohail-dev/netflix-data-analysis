@@ -1,0 +1,23 @@
+# Ignore data files and large datasets
+data/*.csv
+data/*.xlsx
+
+# Ignore virtual environments
+venv/
+.env/
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore output files
+output/*.png
+output/*.pdf
